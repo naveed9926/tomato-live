@@ -4,6 +4,8 @@ A backend for food orders. When the food is READY, the order is offered to the n
 
 Tech: Java 21, Spring Boot, PostgreSQL. One app with separate packages.
 
+Live link: https://tomato-live-ps6c.onrender.com (API docs at `/docs`). It runs on a free plan, so the first request after a long idle time can take up to 50 seconds.
+
 ## How to run
 1. Start the database: `docker run -d --name pg -e POSTGRES_PASSWORD=dev -e POSTGRES_DB=tomato -p 5440:5432 postgres:17`
 2. Start the app: `$env:EVAL_ENABLED="true"; .\mvnw spring-boot:run`
@@ -63,4 +65,4 @@ The response also has a `delay_reason` for ops: PAYMENT_PENDING, WAITING_FOR_RES
 ## AI usage log
 - Claude: architecture, most of the code, and the docs.
 - GitHub Copilot: project setup and file cleanup.
-- I read the order, dispatch and webhook code and ran the smoke test locally.
+- I read the order, dispatch and webhook code and ran the smoke test locally and on the live link.
